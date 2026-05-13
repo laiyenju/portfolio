@@ -25,6 +25,7 @@ A comparative assessment of AI design tools—Gemini 3 Pro, Claude Sonnet 4.5, a
 
 - **Role:** Researcher
 - **Focus:** AI design translation, Builder Mode workflows
+- [Link to the presentation](https://www.figma.com/deck/vrzBeWCaFCrrbcEfoR7bUF)
 
 ### 3. Genie AI (2023-2024)
 **AI Analytics SaaS for MarTech**
