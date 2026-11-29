@@ -2,11 +2,15 @@
 
 > **Design what disrupts, Build what changes things**
 
+📄 **[View my CV (PDF)](./Yen_Lai_CV_2026.pdf)**
+
 This repository contains my professional portfolio showcasing design and product work from 2021-2026.
 
 ## About
 
 I'm a UX Designer and Product Manager specializing in design systems, AI-powered products, and user-centered digital experiences. My work spans financial services, SaaS platforms, mobile apps, and e-commerce.
+
+👉 **[Read my full CV here](./Yen_Lai_CV_2026.pdf)**
 
 ## Featured Projects
 
