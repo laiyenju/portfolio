@@ -6,6 +6,8 @@ This repository contains my professional portfolio showcasing design and product
 
 ## About
 
+📄 **[View my CV (PDF)](./Yen_Lai_CV_2026.pdf)**
+
 I'm a UX Designer and Product Manager specializing in design systems, AI-powered products, and user-centered digital experiences. My work spans financial services, SaaS platforms, mobile apps, and e-commerce.
 
 ## Featured Projects
